@@ -1,0 +1,22 @@
+Технічні навички
+
+Я працюю з такими мовами програмування:
+- Java;
+- C++;
+- Python;
+- JavaScript.
+
+Маю досвід роботи з HTML, CSS та React.
+
+Серед інструментів, які я використовую:
+- IntelliJ IDEA;
+- Visual Studio;
+- PyCharm;
+- Visual Studio Code;
+- Git та GitHub.
+
+Також працювала зі Spring Boot, Spring Data JPA,
+Gradle, Maven, Docker, PostgreSQL та MySQL.
+
+Маю досвід створення REST API, роботи з базами
+даних, написання тестів та контролю версій.
